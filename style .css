@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  background-color: #ccc;
+}
+
+html {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  font-size: 10px;
+}
+
+.card {
+  width: 35em;
+  margin: 5em auto;
+  background-color: red;
+  border: 0.2em solid black;
+  border-radius: 1.5em;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.card header {
+  background-image: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0));
+  border-radius: 1.5em 1.5em 0 0;
+  padding: 1em;
+  height: 5em;
+  box-sizing: border-box;
+}
+
+.card header h2 {
+  font-size: 2em;
+  line-height: 3em;
+  margin: 0;
+  color: black;
+}
+
+.card article {
+  display: flex;
+  padding: 1em;
+  background-color: rgba(0, 0, 0, 0.2);
+  box-sizing: border-box;
+  gap: 1em;
+  align-items: flex-start;
+  /* Remove fixed height to let content grow */
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.card article img {
+  max-width: 35%;
+  height: auto;
+  border-radius: 0.5em;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.card article p {
+  font-size: 1.4em;
+  line-height: 1.5;
+  color: #fff;
+  margin: 0;
+  word-wrap: break-word;
+}
+
+.card footer {
+  background-image: linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.1));
+  border-radius: 0 0 1.5em 1.5em;
+  padding: 1em;
+  height: 5em;
+  box-sizing: border-box;
+}
+
+.card footer p {
+  font-size: 1.5em;
+  line-height: 3em;
+  margin: 0;
+  color: black;
+}
